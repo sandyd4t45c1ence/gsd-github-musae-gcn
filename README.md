@@ -52,8 +52,6 @@ GCN unggul pada seluruh 5 seed. Hasil ini belum diuji signifikansi statistiknya 
 ├── README.md
 ├── notebooks/
 │   └── GCN_vs_MLP_MUSAE.ipynb     # notebook lengkap (EDA, model, training, evaluasi)
-├── figures/                       # gambar hasil (ENA, kurva training, metrik, confusion matrix)
-└── laporan/                       # laporan kemajuan
 ```
 
 ## Cara Menjalankan
